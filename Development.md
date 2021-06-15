@@ -1,4 +1,3 @@
-# Development
 For the best development experience, you'll want to use [npm link](https://docs.npmjs.com/cli/v6/commands/npm-link) in order to develop `bugsplat-js-api-client` and consuming packages (WebAppApiTests, bugsplat-web-app, etc) simultaneously. By using `npm link` in conjuncture with TypeScript's `watch` feature you can make a change in `@bugsplat/js-api-client` and have it automatically update in the consuming project.
 
 The following steps will make a local version of `@bugsplat/js-api-client` available to a consuming package:
