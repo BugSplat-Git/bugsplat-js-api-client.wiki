@@ -6,7 +6,7 @@ The following steps will make a local version of `@bugsplat/js-api-client` avail
 3. `npm run build`
 4. `npm link`
 
-The following command will configure the consuming package to use the local version of `@bugsplat/js-api-client`
+The following command will configure the consuming package to use the local version of `@bugsplat/js-api-client`:
 1. `npm link @bugsplat/js-api-client`
 
 Depending on if the consuming package is running in Node.js or a web browser you can configure `@bugsplat/js-api-client` to automatically re-compile when a change is detected:
