@@ -1,0 +1,5 @@
+This repo is automatically released to npm via [GitHub Actions](https://docs.github.com/en/actions) and [Semantic Release](https://semantic-release.gitbook.io/semantic-release). An [Actions workflow](https://github.com/BugSplat-Git/bugsplat-js-api-client/blob/main/.github/workflows/release.yml) is triggered when a PR is merged to the `main` branch, incrementing the version number, building the package, and uploading the result to npm. The following steps must be followed to ensure that the release process works correctly.
+
+1. Every commit must follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) standard for [Semantic Release](https://semantic-release.gitbook.io/semantic-release) to increment the version number
+2. Use [Squash and Merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges#squash-and-merge-your-commits) with a commit message that adheres to the Conventional Commits standard
+3. Be sure that API updates are deployed first. Changes will not be deployed if Unit or E2E tests fail.
